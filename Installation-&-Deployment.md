@@ -4,7 +4,7 @@ This would allow you to make local changes to the website, without affecting the
 
 ## Prerequisites
 
-The following software is required to clone the repository and deploy it:
+**The following software is required to clone the repository and deploy it:**
 
 1. [Node.js](https://nodejs.org/en/download/)
 2. [pnpm](https://pnpm.io/installation) (or install via Node.js with `npm install -g pnpm`)
@@ -13,12 +13,28 @@ The following software is required to clone the repository and deploy it:
 
 _An optional installation of [GitHub Desktop](https://desktop.github.com/) can be used for to use Git easier through a GUI._
 
-The following extensions are required for the linting commit check:
+<details>
+<summary>What does each of these do?</summary>
+<br>
+<blockquote>
+<b>Node.js</b>: A JavaScript runtime that provides an environment for the website to run on
+<br>
+<b>pnpm</b>: A Node.js package manager (similar to npm) for handling package dependencies that the website requires to run
+<br>
+<b>Git</b>: A version control system that allows multiple developers to track changes to files and the repository
+<br>
+<b>VSCode</b>: A code editor + extensions to improve your coding experience
+</blockquote>
+</details>
+
+**The following extensions are required for the linting commit check:**
 
 - [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 - [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 
-Install the following extensions for a better development experience:
+*These extensions allow for [code linting](https://en.wikipedia.org/wiki/Lint_(software))*
+
+**Install the following extensions for a better development experience:**
 
 - [Error Lens](https://marketplace.visualstudio.com/items?itemName=usernamehw.errorlens)
 - [Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
@@ -32,6 +48,6 @@ Install the following extensions for a better development experience:
 To run the website on your local machine, follow these steps:
 
 1. Clone the repository ([guide](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository))
-2. Run `pnpm install` to install all the dependencies
+2. Run `pnpm install` to install all the dependencies (only need to run once, or if the `package.json` is changed)
 3. Run `pnpm start` to start the development server
 4. Open `http://localhost:4321` with your browser to see the website
