@@ -14,17 +14,22 @@ This would allow you to make local changes to the website, without affecting the
 _An optional installation of [GitHub Desktop](https://desktop.github.com/) can be used for to use Git easier through a GUI._
 
 <details>
-<summary>What does each of these do?</summary>
-<br>
-<blockquote>
-<b>Node.js</b>: A JavaScript runtime that provides an environment for the website to run on
-<br>
-<b>pnpm</b>: A Node.js package manager (similar to npm) for handling package dependencies that the website requires to run
-<br>
-<b>Git</b>: A version control system that allows multiple developers to track changes to files and the repository
-<br>
-<b>VSCode</b>: A code editor + extensions to improve your coding experience
-</blockquote>
+  <summary>What does each of these do?</summary>
+  <br>
+  <ul>
+    <li>
+      <b>Node.js</b>: A JavaScript runtime that provides an environment for the website to run on 
+    </li>
+    <li>
+      <b>pnpm</b>: A Node.js package manager (similar to npm) for handling package dependencies that the website requires to run
+    </li>
+    <li>
+      <b>Git</b>: A version control system that allows multiple developers to track changes to files and the repository
+    </li>
+    <li>
+       <b>VSCode</b>: A code editor + extensions to improve your coding experience
+    </li>
+  </ul>
 </details>
 
 **The following extensions are required for the linting commit check:**
