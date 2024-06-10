@@ -7,7 +7,7 @@ This would allow you to make local changes to the website, without affecting the
 The following software is required to clone the repository and deploy it:
 
 1. [Node.js](https://nodejs.org/en/download/)
-2. [pnpm](https://pnpm.io/installation) (or install with Node.js via `npm install -g pnpm`)
+2. [pnpm](https://pnpm.io/installation) (or install via Node.js with `npm install -g pnpm`)
 3. [Git](https://git-scm.com/downloads)
 4. [VSCode](https://code.visualstudio.com/download)
 
