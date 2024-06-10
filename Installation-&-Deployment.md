@@ -41,6 +41,7 @@ _An optional installation of [GitHub Desktop](https://desktop.github.com/) can b
 
 **Install the following extensions for a better development experience:**
 
+- [Astro](https://marketplace.visualstudio.com/items?itemName=astro-build.astro-vscode)
 - [Error Lens](https://marketplace.visualstudio.com/items?itemName=usernamehw.errorlens)
 - [Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
 - [MDX Preview](https://marketplace.visualstudio.com/items?itemName=xyc.vscode-mdx-preview)
