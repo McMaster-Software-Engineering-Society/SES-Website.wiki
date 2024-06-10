@@ -21,3 +21,8 @@ Here is a detailed outline of the project's file structure.
 #### public
 #### src
 #### src/assets/
+#### src/components/
+#### src/content/
+#### src/layouts/
+#### src/pages/
+#### src/utils
