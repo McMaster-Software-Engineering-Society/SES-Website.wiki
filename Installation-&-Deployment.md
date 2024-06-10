@@ -1,4 +1,3 @@
-# Installation & Deployment
 The following steps outlined below will allow you to run a local deployment of the website on your own machine.
 
 This would allow you to make local changes to the website, without affecting the production deployment until your changes are pushed & merged.
