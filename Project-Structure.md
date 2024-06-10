@@ -1,4 +1,4 @@
-Here is a detailed outline of the project's file structure.
+This is the general structure of the project, which is built using the [Astro](https://astro.build/) framework.
 
 ```
 ├───.astro
@@ -7,18 +7,20 @@ Here is a detailed outline of the project's file structure.
 └───src
     ├───assets
     ├───components
-    │   ├───navbar
-    │   └───ui
-    │       └───icons
     ├───content
     ├───layouts
     ├───pages
     └───utils
 ```
 
-#### .astro
-#### .vscode
-#### public
+## Project Structure Explanation
+
+## Root directory
+.astro
+.vscode
+public
+
+## `/src/` directory
 #### src
 #### src/assets/
 #### src/components/
