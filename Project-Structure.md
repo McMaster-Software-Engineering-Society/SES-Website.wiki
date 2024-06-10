@@ -15,7 +15,7 @@ This is the general structure of the project, which is built using the [Astro](h
 
 ## Project Structure Explanation
 
-## Root directory
+### Root directory
 
 <details>
 <summary>
@@ -51,7 +51,7 @@ Details
 `tsconfig.json`: This is a configuration file for the TypeScript compiler. It specifies the root files and the compiler options required to compile the project.
 </details>
 
-## `src` directory
+### `src` directory
 
 The `src` folder (short for "source") contains all the source code of your application.
 <br>
