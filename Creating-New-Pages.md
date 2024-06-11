@@ -10,6 +10,7 @@ Here is an example of a `.astro`page:
 import PageLayout from "@layouts/PageLayout.astro";
 // Insert other frontmatter here
 ---
+
 <PageLayout title="My Page Title">
   <p>Hello world!</p>
 </PageLayout>
