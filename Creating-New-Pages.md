@@ -46,4 +46,4 @@ import MarkdownLayout from '@layouts/MarkdownLayouts.astro'
 
 The file name is the exact path used by visitors to navigate your website. For example, if you added a new page with the filename, `my-new-page.astro`, then the URL to view the page would be https://ses.eng.mcmaster.ca/my-new-page.
 
-If you wanted the page to be in a subcategory path, such as `/my-category/my-new-page`, then you would create a new directory in the `/src/pages/` directory, and place your page file inside of `/src/pages/my-category/`
+If you wanted the page to be in a subcategory path, such as `/my-category/my-new-page`, then you would create a new directory in the `/src/pages/` directory, and place your page file inside of `/src/pages/my-category/`.
