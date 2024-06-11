@@ -27,7 +27,7 @@ Here is an example of a `.mdx` page:
 ```mdx
 import MarkdownLayout from '@layouts/MarkdownLayouts.astro'
 
-<MarkdownLayout>
+<MarkdownLayout title="My Page Title">
   # This is a Heading 1
   # This is a Heading 2
   *This is in italics*
