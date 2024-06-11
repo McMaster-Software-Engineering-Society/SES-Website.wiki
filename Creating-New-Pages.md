@@ -1,3 +1,8 @@
+There are two types of pages that the website supports: Astro (`.astro`) and MDX (`.mdx`).
+
+For any pages of a custom look, then use an Astro-type page.
+For any pages that are text-heavy (e.g., blog style), then use an MDX-type page.
+
 ## Adding an Astro `.astro` Page
 
 `.astro` pages are built using Astro's component syntax, which allows you to mix HTML, JavaScript, and Astro components seamlessly.
@@ -18,7 +23,7 @@ import PageLayout from "@layouts/PageLayout.astro";
 
 **Note**: The frontmatter, located in between the two `---` lines, is where any JavaScript/TypeScript code is to be executed. This block is executed before the HTML in the Astro file is rendered.
 
-## Adding a Markdown Page (`.mdx`)
+## Adding an MDX Page (`.mdx`)
 
 `.mdx` pages allow you to write Markdown content with embedded JSX components. This is useful for content-heavy pages, like blog posts, where you want to mix Markdown with React components. This is useful for creating content-rich pages with embedded interactive components.
 
