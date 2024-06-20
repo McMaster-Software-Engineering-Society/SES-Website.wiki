@@ -1,6 +1,6 @@
 On our `/course/past-outlines` page, everything is coded to automatically fetch all past outlines from a specific directory (`/public/past-outlines/`). Adding new course outlines to our database requires no additional code implementation.
 
-### How to Add a New Course Outline
+## How to Add a New Course Outline
 
 1. If the course outline is not a PDF (i.e., `.docx`), convert it into a PDF.
 2. Ensure the PDF file size is not too large (ideally, it should not exceed 500 KB). If it is too large, put it through a PDF compressor ([Adobe's is free](https://www.adobe.com/ca/acrobat/online/compress-pdf.html))
