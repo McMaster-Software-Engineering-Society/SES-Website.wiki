@@ -31,7 +31,7 @@ To add a Markdown page, add a new file with the `.mdx` extension (e.g., `my-new-
 
 Here is an example of a `.mdx` page:
 ```mdx
-import MarkdownLayout from '@layouts/MarkdownLayouts.astro'
+import MarkdownLayout from '@layouts/MarkdownLayout.astro'
 
 <MarkdownLayout title="My Page Title">
   # This is a Heading 1
