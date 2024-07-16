@@ -3,3 +3,4 @@
 3. [Branch & Commit Message Naming Convention](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Branch-&-Commit-Message-Naming-Conventions)
 4. [Creating New Pages](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Creating-New-Pages)
 5. [Adding Past Course Outlines](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-Past-Course-Outlines)
+6. [Adding to Hackathons List](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-to-Hackathons-List)
