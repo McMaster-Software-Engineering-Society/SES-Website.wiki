@@ -7,3 +7,4 @@
 
 1. [Adding Past Course Outlines](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-Past-Course-Outlines)
 2. [Adding to Hackathons List](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-to-Hackathons-List)
+3. [Adding Blog Posts](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-Blog-Posts)
