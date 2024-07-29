@@ -1,4 +1,4 @@
-The social media icon button links fetch from the same array defined in `/src/data/social-media.ts`. Modifying the `socialMedia` array will reflect across the whole website.
+The social media icon button links fetch from the same array defined in `/src/data/social-media.ts`. Modifying the `socialMedia` array will reflect across the whole website (i.e., social media buttons on the home page, in the footer, etc.).
 
 `socialMedia` is an array of objects that are structured in the following way:
 ```ts
