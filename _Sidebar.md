@@ -13,4 +13,4 @@
 
 #### Miscellaneous
 
-1. Adding/Modifying Social Media Buttons
+1. [Modifying SES Social Media Links](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Modifying-SES-Social-Media-Links)
