@@ -1,8 +1,8 @@
-On our `/experiences/conferences` page, everything is coded to automatically fetch a list from a specific directory (`/src/content/conferences/`). Adding new conferences to the website's list requires no additional code implementation.
+On our `/events` page, everything is coded to automatically fetch a list from a specific directory (`/src/content/events/`). Adding new events to the website's list requires no additional code implementation.
 
-## How to Add/Modify to the Conferences List
+## How to Add/Modify to the Events List
 
-1. Create a new `.md` file (with any filename), and place it inside of `/src/content/conferences/`
+1. Create a new `.md` file (with any filename), and place it inside of `/src/content/events/`
    
 2. Inside of the file, the format is as follows:
 
