@@ -1,0 +1,3 @@
+All form links (i.e., Google Forms) are stored inside the `/src/data/forms.ts` file. You can modify any of the exported constants in this file, and it will be reflected to its respective pages.
+
+*Note*: For any built-in forms (i.e., Suggestions and Academic Concerns form), where it is using the `<GoogleForm />` component to autofill, then the form ID should be stored as the constant, instead of the full URL. (e.g. instead of `"https://docs.google.com/forms/d/e/1FAIpQLSe2BwSEd0JkYzIfILQOhsreYF1RxZ5btCugcdU5h8TiRV_AMA/viewform?usp=sf_link"`, only include the `"1FAIpQLSe2BwSEd0JkYzIfILQOhsreYF1RxZ5btCugcdU5h8TiRV_AMA"` part)
