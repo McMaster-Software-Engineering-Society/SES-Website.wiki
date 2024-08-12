@@ -24,7 +24,7 @@ image: {
 ---
 ```
 
-*Note*: For the image `src` field, place your image file inside the `/public/experiences/conferences/` directory, and write the relative path, without including the `/public` prefix
+*Note*: For the image `src` field, place your image file inside the `/public/experiences/hackathons/` directory, and write the relative path, without including the `/public` prefix
 
 **Example file**
 
