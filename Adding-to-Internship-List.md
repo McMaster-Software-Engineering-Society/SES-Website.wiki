@@ -7,9 +7,11 @@ On our `/experiences/internships` page, everything is coded to automatically fet
 2. Inside of the file, the format is as follows:
 
 ```md
+---
 title: 
 link: 
 author: 
+---
 ```
 
 **Example file**
