@@ -34,6 +34,12 @@ title: "Software Touches Grass"
 startDateTime: "2024-09-10 17:30"
 endDateTime: "2024-09-10 18:30"
 location: "Cootes Paradise"
+googleMapsLink: "https://maps.app.goo.gl/NABe7i6EtrnaUhS8A"
+image: {
+  src: "/events/hiking-trail.png"
+  alt: "Hiking trail"
+}
+link: "https://forms.gle/XXXXXXXXXXXXX"
 ---
 
 Meet us outside Les Princes Hall for a retreat into nature through a scenic hiking trail.
