@@ -8,7 +8,7 @@ On our `/contact/sponsorship` page, everything is coded to automatically fetch a
 
 ```md
 ---
-name: "Computing Councils of Canada"
+name: 
 logo:
   {
     src: 
