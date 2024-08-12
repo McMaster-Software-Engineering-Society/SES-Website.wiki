@@ -10,6 +10,7 @@
 1. [Adding to Events List](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-to-Events-List)
 1. [Adding to Hackathons List](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-to-Hackathons-List)
 1. [Adding to Conferences List](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-to-Conferences-List)
+1. [Adding to Internships List](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-to-Internship-List)
 1. [Adding Blog Posts](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-Blog-Posts)
 1. [Adding Instagram Post Embeds](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-Instagram-Post-Embeds)
 
