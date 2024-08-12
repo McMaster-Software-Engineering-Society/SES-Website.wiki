@@ -8,8 +8,9 @@
 
 1. [Adding Past Course Outlines](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-Past-Course-Outlines)
 2. [Adding to Hackathons List](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-to-Hackathons-List)
-3. [Adding Blog Posts](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-Blog-Posts)
-4. [Adding Instagram Post Embeds](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-Instagram-Post-Embeds)
+3. [Adding to Conferences List](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-to-Conferences-List)
+4. [Adding Blog Posts](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-Blog-Posts)
+5. [Adding Instagram Post Embeds](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-Instagram-Post-Embeds)
 
 #### Miscellaneous
 
