@@ -2,7 +2,7 @@ On our `/experiences/hackathons` page, everything is coded to automatically fetc
 
 ## How to Add/Modify to the Hackathons List
 
-1. Create a new `.astro` file (with any filename), and place it inside of either:
+1. Create a new `.md` file (with any filename), and place it inside of either:
    
     a. `/src/content/mcmasterHackathons/` for McMaster hackathons, or 
     
@@ -10,7 +10,7 @@ On our `/experiences/hackathons` page, everything is coded to automatically fetc
 
 2. Inside of the file, the format is as follows:
 
-```astro
+```md
 ---
 title: 
 description: 
@@ -26,7 +26,7 @@ image: {
 
 **Example file**
 
-```astro
+```md
 ---
 title: "DeltaHacks"
 description: "McMaster's annual student hackathon for change. Encouraging students in all fields of study to come together to build real world applications that create positive change."
