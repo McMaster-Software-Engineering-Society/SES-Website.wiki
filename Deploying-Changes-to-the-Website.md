@@ -1,4 +1,4 @@
-The SES website is run on Netlify, which is linked to this GitHub repository to automatically deploy the latest committed changes. There are two main branches on this repository:
+The SES website is run on [Netlify](https://www.netlify.com/), which is linked to this GitHub repository to automatically deploy the latest committed changes. There are two main branches on this repository:
 
 - `production`: This is the branch that Netlify automatically pulls from and deploys to the official, live website. Any changes to the website must be merged in from the `staging` branch, and should not be committed directly to the `production` branch
 - `staging`: This is the branch where all finalized website changes should merge and run on a development build to confirm that the new changes are fully working and don't break the website. When everything is confirmed and tested, then a PR should be made to merge the changes from the `staging` branch to the `production` branch
