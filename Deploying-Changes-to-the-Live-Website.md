@@ -26,7 +26,10 @@ ssh <user>@<hostname>
 ```bash
 bash redeploy.sh
 ```
-3. 
+3. After a moment, it will prompt you to enter the user password. This is required to move the website files and restart the Apache web server
+```bash
+[sudo] password for <user>:
+```
 
 
 2. Change your directory to the SES-Website folder (`cd ~/SES-Website`)
@@ -36,4 +39,4 @@ git fetch
 git switch production
 git pull
 ```
-4. 
+4. If you see no errors (`[DEPLOYMENT] ERROR:`), and you are shown a successful message (`[DEPLOYMENT] SUCCESS`), then the website has successfully updated and restarted! All new changes should be visible at https://ses.eng.mcmaster.ca/
