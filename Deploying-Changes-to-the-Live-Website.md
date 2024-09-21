@@ -40,3 +40,49 @@ git switch production
 git pull
 ```
 4. If you see no errors (`[DEPLOYMENT] ERROR:`), and you are shown a successful message (`[DEPLOYMENT] SUCCESS`), then the website has successfully updated and restarted! All new changes should be visible at https://ses.eng.mcmaster.ca/
+
+<details>
+<summary>
+<code>redeploy.sh</code> contents
+</summary>
+
+```bash
+
+#!/bin/bash
+
+# Navigate to the SES-Website directory
+echo "[DEPLOYMENT] Navigating to the SES-Website directory..."
+cd /home/ses/SES-Website || { echo "[DEPLOYMENT] ERROR: Failed to navigate to SES-Website directory"; exit 1; }
+
+# Fetch the latest code from the production branch
+echo "[DEPLOYMENT] Fetching the latest code from the production branch..."
+git fetch origin production || { echo "[DEPLOYMENT] ERROR: Failed to fetch from the production branch"; exit 1; }
+
+# Reset to the latest commit on the production branch
+echo "[DEPLOYMENT] Resetting local branch to match the latest commit on the production branch..."
+git reset --hard origin/production || { echo "[DEPLOYMENT] ERROR: Failed to reset to the latest commit"; exit 1; }
+
+# Install project dependencies
+echo "[DEPLOYMENT] Installing/updating project dependencies..."
+pnpm install || { echo "[DEPLOYMENT] ERROR: Failed to install dependencies"; exit 1; }
+
+# Build the project to generate the dist folder
+echo "[DEPLOYMENT] Building the project to generate the dist folder..."
+pnpm run build || { echo "[DEPLOYMENT] ERROR: Failed to build the project"; exit 1; }
+
+# Delete everything inside /var/www/html
+echo "[DEPLOYMENT] Deleting old files in /var/www/html..."
+sudo rm -rf /var/www/html/* || { echo "[DEPLOYMENT] ERROR: Failed to delete old files in /var/www/html"; exit 1; }
+
+# Copy the contents of the dist folder to Apache's document root
+echo "[DEPLOYMENT] Copying the contents of the dist folder to /var/www/html/..."
+sudo cp -r dist/* /var/www/html/ || { echo "[DEPLOYMENT] ERROR: Failed to copy files to /var/www/html"; exit 1; }
+
+# Restart the Apache httpd service
+echo "[DEPLOYMENT] Restarting the Apache web server..."
+sudo systemctl restart httpd || { echo "[DEPLOYMENT] ERROR: Failed to restart Apache"; exit 1; }
+
+# Completion message
+echo "[DEPLOYMENT] SUCCESS: Deployment completed! Your website is now live with the latest changes."
+```
+</details>
