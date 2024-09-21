@@ -1,4 +1,4 @@
-1. [Installation & Deployment](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Installation-&-Deployment)
+1. [Installation & Local Deployment](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Installation-&-Deployment)
 2. [Project Structure](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Project-Structure)
 3. [Branch & Commit Message Naming Convention](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Branch-&-Commit-Message-Naming-Conventions)
 4. [Creating New Pages](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Creating-New-Pages)
