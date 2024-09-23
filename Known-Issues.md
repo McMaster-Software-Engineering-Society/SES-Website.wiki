@@ -1,0 +1,1 @@
+* There is an issue with any `href` navigation, where using `href="/events"` to visit [ses.eng.mcmaster.ca/events](ses.eng.mcmaster.ca/events) does not work on mobile browsers. A temporary solution to fixing this is ensuring that all `href` tags have a trailing slash, like `href="/events/"`, to visit [ses.eng.mcmaster.ca/events/](ses.eng.mcmaster.ca/events/)
