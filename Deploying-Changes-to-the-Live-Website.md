@@ -86,3 +86,25 @@ sudo systemctl restart httpd || { echo "[DEPLOYMENT] ERROR: Failed to restart Ap
 echo "[DEPLOYMENT] SUCCESS: Deployment completed! Your website is now live with the latest changes."
 ```
 </details>
+
+## Useful Commands to Know
+
+Start Apache httpd service to start the SES website
+```bash
+sudo systemctl start ses-website
+```
+
+Check the current status of the website's server
+```bash
+sudo systemctl status ses-website
+```
+
+Stop Apache httpd service to stop the SES website
+```bash
+sudo systemctl stop ses-website
+```
+
+Restart Apache httpd service to restart the SES website
+```bash
+sudo systemctl stop ses-website
+```
