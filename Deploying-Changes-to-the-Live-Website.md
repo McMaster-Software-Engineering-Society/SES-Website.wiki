@@ -108,3 +108,7 @@ Restart Apache httpd service to restart the SES website
 ```bash
 sudo systemctl stop ses-website
 ```
+
+## What to Do If Website Expires or Breaks
+
+Contact Derek Lipiec ([lipiec@mcmaster.ca](mailto:lipiec@mcmaster.ca)) on MS Teams.
