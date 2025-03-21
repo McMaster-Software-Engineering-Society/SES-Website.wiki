@@ -24,22 +24,13 @@ ssh <user>@<hostname>
 ```
 *The username, hostname, and password is secret. Only permitted users can access it.*
 
-2.  While in the home (`~`) directory, execute the `redeploy.sh` script
+2.  While in the home (`~`) directory, execute the `redeploy.sh` script. This will pull new changes from the `production` branch, build the `dist` files, move the contents into the correct directory, and restart the website with the updated files.
 ```bash
 bash redeploy.sh
 ```
 3. After a moment, it will prompt you to enter the user password. This is required to move the website files and restart the Apache web server
 ```bash
 [sudo] password for <user>:
-```
-
-
-2. Change your directory to the SES-Website folder (`cd ~/SES-Website`)
-3. The SES-Website is a Git directory, where the repository is cloned into. Update the repository by fetching and pulling the latest changes from the `production` branch
-```bash
-git fetch
-git switch production
-git pull
 ```
 4. If you see no errors (`[DEPLOYMENT] ERROR:`), and you are shown a successful message (`[DEPLOYMENT] SUCCESS`), then the website has successfully updated and restarted! All new changes should be visible at https://ses.eng.mcmaster.ca/
 
