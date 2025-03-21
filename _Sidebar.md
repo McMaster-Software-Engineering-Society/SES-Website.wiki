@@ -21,4 +21,4 @@
 1. [Modifying Form Links](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Modifying-Form-Links)
 1. [Known Issues](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Known-Issues)
 1. [Navigation Bar "NEW" Badge](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Navigation-Bar-%22NEW%22-Badge)
-1. [Using Stock Photographs]()
+1. [Using Stock Photographs](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Using-Stock-Photographs)
