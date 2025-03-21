@@ -1,4 +1,6 @@
-~~The SES website is run on [Netlify](https://www.netlify.com/), which is linked to this GitHub repository to automatically deploy the latest committed changes.~~ The SES website is run on the SES Virtual Machine (VM), hosted on McMaster's Computing and Software (CAS) servers. To update the website, the changes must be pulled from GitHub, followed by rebuilding the website files, and restarting the Apache httpd service that is running the website.
+~~The SES website is run on [Netlify](https://www.netlify.com/), which is linked to this GitHub repository to automatically deploy the latest committed changes.~~ The SES website is run on the SES Virtual Machine (VM), hosted on McMaster's Computing and Software (CAS) servers. It is not actually running off of a Node.js web server, like you would normally set up with `pnpm dev` to deploy it locally. Instead, we are utilising the existing Apache httpd service to run the website, by building the website with `pnpm build`, and deploying the files from the `dist` directory.
+
+To update the website, the changes must be pulled from GitHub, followed by rebuilding the website files, and restarting the Apache httpd service that is running the website.
 
 There are two main branches on this repository:
 
