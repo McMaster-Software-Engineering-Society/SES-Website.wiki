@@ -111,4 +111,4 @@ sudo systemctl stop ses-website
 
 ## What to Do If Website Expires or Breaks
 
-Contact Derek Lipiec ([lipiec@mcmaster.ca](mailto:lipiec@mcmaster.ca)) on MS Teams.
+Contact Derek Lipiec ([lipiec@mcmaster.ca](mailto:lipiec@mcmaster.ca)) on MS Teams. He might not be familiar with our `Node.js` web server, using `pnpm`, or `Astro.js`, but he does know a lot about website hosting & renewing certificates 😊.
