@@ -19,4 +19,5 @@
 
 1. [Modifying SES Social Media Links](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Modifying-SES-Social-Media-Links)
 1. [Modifying Form Links](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Modifying-Form-Links)
-3. [Known Issues](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Known-Issues)
+1. [Known Issues](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Known-Issues)
+1. [Navigation Bar "NEW" Badge](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Navigation-Bar-%22NEW%22-Badge)
