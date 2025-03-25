@@ -9,3 +9,7 @@ On our `/course/past-outlines` page, everything is coded to automatically fetch 
 5. Ensure the PNG filenames match the naming convention: `COURSE_CODE-Term-Year-Page#.png`<br />(**IMPORANT!** _The page # should not have any leading 0's. pdf2png's website might include them if the # of pages in the PDF is >= 10_).<br />The PNGs ***must*** start with the same filename as its corresponding PDF.<br />Example `SFWRENG-3XB3-Fall-2024-1.png`, `SFWRENG-3XB3-Fall-2024-2.png`, etc.
 6. Place both the past outline PDF and all its corresponding PNGs inside the `/public/past-outlines/` directory. Do not create any subdirectories inside of this folder.
 7. Done! Have your changes be merged into `production` through PRs, and the website should now pull your new course outline the next time it rebuilds.
+
+## Getting New Course Outlines
+
+Every term, we should aim to update our course outline database with each new outline that gets released with every class. This can be fetched directly from the year reps, or from the CAS Undergraduate Admin ([casug@mcmaster.ca](mailto:casug@mcmaster.ca)). There is also a drop-box form that anyone can submit their outlines (located at the bottom of the course outline page), but it's pretty much unused.
