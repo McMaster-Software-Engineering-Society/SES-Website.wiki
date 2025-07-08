@@ -1,3 +1,5 @@
+#### Getting Started
+
 1. [Installation & Local Deployment](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Installation-&-Local-Deployment)
 2. [Project Structure](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Project-Structure)
 3. [Branch & Commit Message Naming Convention](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Branch-&-Commit-Message-Naming-Conventions)
