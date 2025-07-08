@@ -24,3 +24,4 @@
 1. [Known Issues](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Known-Issues)
 1. [Navigation Bar "NEW" Badge](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Navigation-Bar-%22NEW%22-Badge)
 1. [Using Stock Photographs](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Using-Stock-Photographs)
+1. [Beginner's Guide to Web Dev](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Beginner%E2%80%99s-Guide-to-React---Tailwind-CSS-Web-Dev)
