@@ -8,7 +8,7 @@ The `production` branch is where the server is cloning and running from. Any cha
 
 1. All individual changes (tickets) should be committed to a new branch, branching off the `production` branch. See [here](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Branch-&-Commit-Message-Naming-Conventions) for more details on branch naming conventions.
 2. When all the changes to a ticket are confirmed and working on a local environment, then a PR can be made for that ticket's branch, where it will merge into `production` as the base. Netlify will automatically deploy a test development build, and send the URL to the deployment in the PR's comments (e.g., https://deploy-preview-##--ses-website.netlify.app/). This is useful for testing the website, before confirming deployment.
-3. Once the PR has been approved and merged, the website must be manually updated and restarted to reflect those changes
+3. Once the PR has been approved and merged, the website must be manually updated and restarted to reflect those changes (see below)
 
 *[Read here](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) for more information on how to make a pull request (PR)*
 
