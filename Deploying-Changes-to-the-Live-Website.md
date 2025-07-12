@@ -6,10 +6,9 @@ The `production` branch is where the server is cloning and running from. Any cha
 
 ## How to add new changes to the website
 
-1. All individual changes (tickets) should be committed to a new branch, branching off the `staging` branch. See [here](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Branch-&-Commit-Message-Naming-Conventions) for more details on branch naming conventions.
-2. When all the changes to a ticket are confirmed and working on a local environment, then a PR can be made for that ticket's branch, where it will merge into `staging` as the base.
-3. After all individual changes have been merged in, confirmed and tested on the `staging` branch, then a final PR can be made to merge the `staging` branch into the `production` branch. When the PR is made to merge between `staging` and `production`, Netlify will automatically deploy a test development build, and send the URL to the deployment in the PR's comments (e.g., https://deploy-preview-##--ses-website.netlify.app/). This is useful for testing the website, before confirming deployment.
-4. Once the PR has been approved and merged, ~~Netlify will automatically detect new changes in the `production` branch, and automatically deploy the new changes to the website in a few minutes.~~ the website must be manually updated and restarted to reflect those changes
+1. All individual changes (tickets) should be committed to a new branch, branching off the `production` branch. See [here](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Branch-&-Commit-Message-Naming-Conventions) for more details on branch naming conventions.
+2. When all the changes to a ticket are confirmed and working on a local environment, then a PR can be made for that ticket's branch, where it will merge into `production` as the base. Netlify will automatically deploy a test development build, and send the URL to the deployment in the PR's comments (e.g., https://deploy-preview-##--ses-website.netlify.app/). This is useful for testing the website, before confirming deployment.
+3. Once the PR has been approved and merged, the website must be manually updated and restarted to reflect those changes
 
 *[Read here](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) for more information on how to make a pull request (PR)*
 
