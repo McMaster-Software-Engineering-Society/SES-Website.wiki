@@ -2,10 +2,7 @@
 
 To update the website, the changes must be pulled from GitHub, followed by rebuilding the website files, and restarting the Apache httpd service that is running the website. Luckily, there is a `redeploy.sh` script that can be found on the VM.
 
-There are two main branches on this repository:
-
-- `production`: ~~This is the branch that Netlify automatically pulls from and deploys to the official, live website.~~ This is the branch that the server is cloning and running from. Any changes to the website must be merged in from the `staging` branch, and should not be committed directly to the `production` branch
-- `staging`: This is the branch where all finalized website changes should merge and run on a development build to confirm that the new changes are fully working and don't break the website. When everything is confirmed and tested, then a PR should be made to merge the changes from the `staging` branch to the `production` branch
+The `production` branch is where the server is cloning and running from. Any changes to the website must be merged in from other branches via PRs, and should not be committed directly to the `production` branch.
 
 ## How to add new changes to the website
 
