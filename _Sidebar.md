@@ -17,6 +17,7 @@
 1. [Adding Blog Posts](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-Blog-Posts)
 1. [Adding Instagram Post Embeds](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-Instagram-Post-Embeds)
 1. [Adding New Courses and Teams](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-New-Clubs-and-Teams)
+1. [Adding to Experiences Page List](https://github.com/McMaster-Software-Engineering-Society/SES-Website/wiki/Adding-to-Experiences-Page-List)
 
 #### Miscellaneous
 
