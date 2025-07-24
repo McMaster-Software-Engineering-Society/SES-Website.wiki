@@ -56,3 +56,11 @@ Before committing your changes, run `pnpm lint:fix` to check your unstaged chang
 
 ### Making a Pull Request
 
+When you are finished with your task, and have *tested* it running successfully on your localhost, then you can make a new PR by visiting the [Pull Requests](https://github.com/McMaster-Software-Engineering-Society/SES-Website/pulls) tab, and clicking the green **New pull request** button.
+
+1. Select the `production` branch as the base branch
+1. Select your own branch as the compare branch
+1. Once it has verified that the branches can be merged, click **Create pull request**. If it says **Can’t automatically merge**, then you may need to rebase your branch with the latest changes from production
+1.Your PR will come with a template to fill in your issue #, description, screenshots (if necessary), and a checklist to go through to make sure your changes have been tested and checked for linting. Be sure to add yourself as the **assignee**, and your dev lead as your **reviewer**
+1. Once your done, click **Create pull request**! You should see the GitHub Actions workflow trigger with tests. Be sure to check up on them after they have been completed
+2. To verify your changes on a live website, the Netlify bot will post a comment on your PR with a **Deploy Preview** URL to view your changes on. Always check the live version before merging your pull request!
