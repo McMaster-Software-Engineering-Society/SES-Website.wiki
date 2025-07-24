@@ -1,3 +1,15 @@
+### Making a Branch
+
+Each ticket requires its own branch, which should be branched off from the `production` branch, as your Pull Requests (PRs) will be merging the branch into `production`.
+
+To ensure that your branches are always up to date with the latest version of the website, you should always:
+
+1. Switch to the `production` branch using `git switch production`
+1. Fetch the latest changes from the remote using `git fetch`
+1. Pull the latest version of the `production` branch and update your local using `git pull`
+1. Make a new branch that branches off of production using `git checkout -b <branch-name>`
+1. Done! You can now commit your changes to your branch
+
 ### Branch Naming Convention
 
 Ensure that all your branches are named according to the following convention:
@@ -33,3 +45,4 @@ Examples:
 
 - `feat: add confirm password field`
 - `fix: submit button not working`
+
