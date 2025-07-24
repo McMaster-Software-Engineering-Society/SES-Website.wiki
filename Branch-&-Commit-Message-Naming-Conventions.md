@@ -46,3 +46,13 @@ Examples:
 - `feat: add confirm password field`
 - `fix: submit button not working`
 
+### Code Linting
+
+Linting is an automated process of checking source code for potential errors, bugs, and stylistic issues. To ensure that all code is consistent across every commit, we implement this check into our GitHub Workflow, which runs on every PR.
+
+It is required that every PR passes this check, before being approved and merged in. To ensure that your code passes the linting check, the repo includes a script that you can run to automatically fix stylistic issues, and warn you of potential errors and bugs.
+
+Before committing your changes, run `pnpm lint:fix` to check your unstaged changes, then stage them into your commit along with the rest of your changes.
+
+### Making a Pull Request
+
