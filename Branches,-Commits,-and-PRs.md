@@ -54,6 +54,25 @@ It is required that every PR passes this check, before being approved and merged
 
 Before committing your changes, run `pnpm lint:fix` to check your unstaged changes, then stage them into your commit along with the rest of your changes.
 
+### Pushing Changes
+
+After you've committed your changes and run `pnpm lint:fix`, you're ready to push your work to GitHub.
+
+If you followed the steps above and created your branch locally, you’ll need to set the upstream the first time you push it:
+```
+git push --set-upstream origin <branch-name>
+```
+This command pushes your branch to GitHub and tells Git to track the remote version of your branch, so future pushes can be done with just:
+```
+git push
+```
+To confirm which branch you’re currently on before pushing, you can use:
+```
+git branch
+```
+The active branch will be marked with an asterisk (`*`).
+
+
 ### Making a Pull Request
 
 When you are finished with your task, and have *tested* it running successfully on your localhost, then you can make a new PR by visiting the [Pull Requests](https://github.com/McMaster-Software-Engineering-Society/SES-Website/pulls) tab, and clicking the green **New pull request** button.
