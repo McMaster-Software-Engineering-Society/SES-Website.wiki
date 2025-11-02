@@ -4,8 +4,8 @@ To add or update a team member, simply create or edit a Markdown file in that fo
 ## How to Add/Modify the SES Team List
 
 1. Prepare the Profile Photo
-- **Crop the photo to a square** (1:1 aspect ratio), as other aspect ratios may cause the image to appear incorrectly on the website.
-- Save the image as `firstname-lastname.png`, `.jpg`, `.jpeg`, or any other image format (use lowercase, hyphens, and no spaces).
+- **Crop the photo to a square** (1:1 aspect ratio), as other aspect ratios may cause the image to appear incorrectly on the website
+- Save the image as `firstname-lastname.png`, `.jpg`, `.jpeg`, or any other image format (use lowercase, hyphens, and no spaces)
 - Place the image in `public/about/profile-photos/`
 
 2. Create your Profile Markdown File
