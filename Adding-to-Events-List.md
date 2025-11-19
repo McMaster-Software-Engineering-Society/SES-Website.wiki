@@ -1,4 +1,4 @@
-On our `/events` page, everything is coded to automatically fetch a list from a specific directory (`/src/content/events/`). Adding new events to the website's list requires no additional code implementation.
+On our `/events` page, everything is coded to automatically fetch a list from a specific directory (`/src/content/events/`). Adding new events to the website's list requires no additional code implementation. Normally, you can just copy the description from our Instagram posts.
 
 ## How to Add/Modify to the Events List
 
