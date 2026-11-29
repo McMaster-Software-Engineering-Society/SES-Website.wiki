@@ -1,4 +1,4 @@
-### Making a Branch
+﻿### Making a Branch
 
 Each ticket requires its own branch, which should be branched off from the `production` branch, as your Pull Requests (PRs) will be merging the branch into `production`.
 
@@ -46,13 +46,15 @@ Examples:
 - `feat: add confirm password field`
 - `fix: submit button not working`
 
+Make one commit for each change that stands on its own.
+
 ### Code Linting
 
 Linting is an automated process of checking source code for potential errors, bugs, and stylistic issues. To ensure that all code is consistent across every commit, we implement this check into our GitHub Workflow, which runs on every PR.
 
 It is required that every PR passes this check, before being approved and merged in. To ensure that your code passes the linting check, the repo includes a script that you can run to automatically fix stylistic issues, and warn you of potential errors and bugs.
 
-Before committing your changes, run `pnpm lint:fix` to check your unstaged changes, then stage them into your commit along with the rest of your changes.
+Before committing your changes, run `pnpm lint:fix` to check your unstaged changes, then stage them into your commit along with the rest of your changes. Also run `pnpm typecheck`.
 
 ### Pushing Changes
 
@@ -75,13 +77,14 @@ The active branch will be marked with an asterisk (`*`).
 
 ### Making a Pull Request
 
-When you are finished with your task, and have *tested* it running successfully on your localhost, then you can make a new PR by visiting the [Pull Requests](https://github.com/McMaster-Software-Engineering-Society/SES-Website/pulls) tab, and clicking the green **New pull request** button.
+When you are finished with your task, and have *tested* it running successfully on your localhost, then you can make a new PR by visiting the [Pull Requests](https://github.com/McMaster-Software-Engineering-Society/SES-Website/pulls) tab, and clicking the green **New pull request** button. Keep each PR small, with one type of change.
 
 1. Select the `production` branch as the base branch
 1. Select your own branch as the compare branch
 1. Once it has verified that the branches can be merged, click **Create pull request**. If it says **Can’t automatically merge**, then you may need to rebase your branch with the latest changes from production
 1. Your PR will come with a template to fill in your issue #, description, screenshots (if necessary), and a checklist to go through to make sure your changes have been tested and checked for linting.
+1. In the description, summarize what changed, link the issue with `Closes #<issue number>`, and end with a small table of lines changed
 1. Add yourself as the **assignee** to the PR
 1. Add your dev lead as your **reviewer** to the PR
 1. Once your done, click **Create pull request**! You should see the GitHub Actions workflow trigger with tests. Be sure to check up on them after they have been completed
-1. To verify your changes on a live website, the Netlify bot will post a comment on your PR with a **Deploy Preview** URL to view your changes on. Always check the live version before merging your pull request!
+1. To verify your changes on a live website, the Netlify bot will post a comment on your PR with a **Deploy Preview** URL to view your changes on. Always check the live version before merging your pull request, and wait for your reviewer's approval.
